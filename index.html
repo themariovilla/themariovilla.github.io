@@ -96,7 +96,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./resources/css/style.css?v=20261002b" />
+  <link rel="stylesheet" href="./resources/css/style.css?v=20261219logos" />
   <link rel="stylesheet" href="./resources/css/ai-mode.css" />
   <style>
     .article-list li.pg-hidden { display: none; }
@@ -416,84 +416,101 @@
           <h3>Hotel Glorieta</h3>
           <p>Santa Fe partner stay with an Instagram collab post.</p>
         </article>
-        <article class="deal-card card">
-          <span class="deal-tag">Partner Stay</span>
-          <h3>Postcard Cabins</h3>
-          <p>Partner cabin stay.</p>
-        </article>
-        <article class="deal-card card">
-          <span class="deal-tag">Product Collaboration</span>
-          <h3>Hisense USA</h3>
-          <p>TV product collaboration.</p>
-        </article>
-        <figure class="tiktok-card">
-          <span class="deal-tag">Simon Malls · Sponsored TikTok</span>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@themariovilla/video/7406064370238688558" data-video-id="7406064370238688558" style="max-width: 605px; min-width: 325px;">
-            <section></section>
-          </blockquote>
-          <a class="tiktok-fallback" href="https://www.tiktok.com/@themariovilla/video/7406064370238688558" target="_blank" rel="noopener" hidden>Watch on TikTok</a>
-        </figure>
-        <figure class="tiktok-card">
-          <span class="deal-tag">Simon Malls · Sponsored TikTok</span>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@themariovilla/video/7332954051283275054" data-video-id="7332954051283275054" style="max-width: 605px; min-width: 325px;">
-            <section></section>
-          </blockquote>
-          <a class="tiktok-fallback" href="https://www.tiktok.com/@themariovilla/video/7332954051283275054" target="_blank" rel="noopener" hidden>Watch on TikTok</a>
-        </figure>
-        <figure class="tiktok-card">
-          <span class="deal-tag">Simon Malls · TikTok</span>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@themariovilla/video/7374485970793614635" data-video-id="7374485970793614635" style="max-width: 605px; min-width: 325px;">
-            <section></section>
-          </blockquote>
-          <a class="tiktok-fallback" href="https://www.tiktok.com/@themariovilla/video/7374485970793614635" target="_blank" rel="noopener" hidden>Watch on TikTok</a>
-        </figure>
-        <figure class="tiktok-card">
-          <span class="deal-tag">PSA · TikTok</span>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@themariovilla/video/7497412807613336862" data-video-id="7497412807613336862" style="max-width: 605px; min-width: 325px;">
-            <section></section>
-          </blockquote>
-          <a class="tiktok-fallback" href="https://www.tiktok.com/@themariovilla/video/7497412807613336862" target="_blank" rel="noopener" hidden>Watch on TikTok</a>
-        </figure>
-        <figure class="tiktok-card">
-          <span class="deal-tag">TikTok</span>
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@themariovilla/video/7446291144280902943" data-video-id="7446291144280902943" style="max-width: 605px; min-width: 325px;">
-            <section></section>
-          </blockquote>
-          <a class="tiktok-fallback" href="https://www.tiktok.com/@themariovilla/video/7446291144280902943" target="_blank" rel="noopener" hidden>Watch on TikTok</a>
-        </figure>
+        <div class="deal-carousel" aria-label="Postcard Cabins, Hisense and Simon Malls highlights">
+          <div class="deal-carousel-track">
+            <figure class="marquee-card deal-slide slide-cabin">
+              <span class="marquee-tag">Partner Stay</span>
+              <span class="slide-big">Postcard<br />Cabins</span>
+              <span class="marquee-label">Partner cabin stay</span>
+            </figure>
+            <figure class="marquee-card deal-slide slide-tv">
+              <span class="marquee-tag">Product Collaboration</span>
+              <span class="slide-big">Hisense<br />USA</span>
+              <span class="marquee-label">TV product collaboration</span>
+            </figure>
+            <figure class="marquee-card deal-slide">
+              <img src="./resources/images/simon-malls-collab.jpg" alt="Simon Malls brand collaboration" loading="lazy" />
+              <span class="marquee-tag">Brand Collab</span>
+              <span class="marquee-label">Simon Malls</span>
+            </figure>
+            <figure class="marquee-card deal-slide deal-slide-video">
+              <iframe src="https://www.tiktok.com/player/v1/7406064370238688558?music_info=1&amp;description=1" title="Simon Malls sponsored TikTok" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <span class="marquee-tag">Simon Malls · Sponsored TikTok</span>
+              <a class="marquee-label slide-link" href="https://www.tiktok.com/@themariovilla/video/7406064370238688558" target="_blank" rel="noopener">Watch on TikTok</a>
+            </figure>
+            <figure class="marquee-card deal-slide deal-slide-video">
+              <iframe src="https://www.tiktok.com/player/v1/7332954051283275054?music_info=1&amp;description=1" title="Simon Malls sponsored TikTok" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <span class="marquee-tag">Simon Malls · Sponsored TikTok</span>
+              <a class="marquee-label slide-link" href="https://www.tiktok.com/@themariovilla/video/7332954051283275054" target="_blank" rel="noopener">Watch on TikTok</a>
+            </figure>
+            <figure class="marquee-card deal-slide deal-slide-video">
+              <iframe src="https://www.tiktok.com/player/v1/7374485970793614635?music_info=1&amp;description=1" title="Simon Malls TikTok" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <span class="marquee-tag">Simon Malls · TikTok</span>
+              <a class="marquee-label slide-link" href="https://www.tiktok.com/@themariovilla/video/7374485970793614635" target="_blank" rel="noopener">Watch on TikTok</a>
+            </figure>
+            <figure class="marquee-card deal-slide">
+              <img src="./resources/images/national-outlet-day.jpg" alt="National Outlet Day event at Simon Malls" loading="lazy" />
+              <span class="marquee-tag">Event</span>
+              <span class="marquee-label">National Outlet Day</span>
+            </figure>
+          
+            <figure aria-hidden="true" class="marquee-card deal-slide slide-cabin">
+              <span class="marquee-tag">Partner Stay</span>
+              <span class="slide-big">Postcard<br />Cabins</span>
+              <span class="marquee-label">Partner cabin stay</span>
+            </figure>
+            <figure aria-hidden="true" class="marquee-card deal-slide slide-tv">
+              <span class="marquee-tag">Product Collaboration</span>
+              <span class="slide-big">Hisense<br />USA</span>
+              <span class="marquee-label">TV product collaboration</span>
+            </figure>
+            <figure aria-hidden="true" class="marquee-card deal-slide">
+              <img src="./resources/images/simon-malls-collab.jpg" alt="Simon Malls brand collaboration" loading="lazy" />
+              <span class="marquee-tag">Brand Collab</span>
+              <span class="marquee-label">Simon Malls</span>
+            </figure>
+            <figure aria-hidden="true" class="marquee-card deal-slide deal-slide-video">
+              <iframe tabindex="-1" src="https://www.tiktok.com/player/v1/7406064370238688558?music_info=1&amp;description=1" title="Simon Malls sponsored TikTok" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <span class="marquee-tag">Simon Malls · Sponsored TikTok</span>
+              <a tabindex="-1" class="marquee-label slide-link" href="https://www.tiktok.com/@themariovilla/video/7406064370238688558" target="_blank" rel="noopener">Watch on TikTok</a>
+            </figure>
+            <figure aria-hidden="true" class="marquee-card deal-slide deal-slide-video">
+              <iframe tabindex="-1" src="https://www.tiktok.com/player/v1/7332954051283275054?music_info=1&amp;description=1" title="Simon Malls sponsored TikTok" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <span class="marquee-tag">Simon Malls · Sponsored TikTok</span>
+              <a tabindex="-1" class="marquee-label slide-link" href="https://www.tiktok.com/@themariovilla/video/7332954051283275054" target="_blank" rel="noopener">Watch on TikTok</a>
+            </figure>
+            <figure aria-hidden="true" class="marquee-card deal-slide deal-slide-video">
+              <iframe tabindex="-1" src="https://www.tiktok.com/player/v1/7374485970793614635?music_info=1&amp;description=1" title="Simon Malls TikTok" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <span class="marquee-tag">Simon Malls · TikTok</span>
+              <a tabindex="-1" class="marquee-label slide-link" href="https://www.tiktok.com/@themariovilla/video/7374485970793614635" target="_blank" rel="noopener">Watch on TikTok</a>
+            </figure>
+            <figure aria-hidden="true" class="marquee-card deal-slide">
+              <img src="./resources/images/national-outlet-day.jpg" alt="National Outlet Day event at Simon Malls" loading="lazy" />
+              <span class="marquee-tag">Event</span>
+              <span class="marquee-label">National Outlet Day</span>
+            </figure>
+          </div>
+        </div>
       </div>
       <h3 class="also-with">Also partnered with</h3>
-      <ul class="chips">
-        <li>Valentino</li>
-        <li>GEICO</li>
-        <li>Tiff&apos;s Treats</li>
-        <li>Hilton Hotels</li>
-        <li>Netflix</li>
-        <li>Corona USA</li>
-        <li>Amazon</li>
-        <li>Daniel Wellington</li>
-        <li>L&apos;Occitane</li>
-        <li>Virgin Voyages</li>
-        <li>Original Penguin</li>
-        <li>Jeni&apos;s Ice Creams</li>
-        <li>Simon Malls</li>
-        <li>Getaway</li>
-        <li>Westlake Dermatology</li>
+      <ul class="chips logo-grid" aria-label="Partner brand logos">
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=valentino.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-serif logo-track">Valentino</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=geico.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-bold logo-blue">GEICO</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=tiffstreats.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-script logo-teal">Tiff's Treats</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=hilton.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-serif logo-navy">Hilton Hotels</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=netflix.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-bold logo-red logo-track">Netflix</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=coronausa.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-serif logo-gold">Corona USA</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=amazon.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-bold logo-dark">Amazon</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=danielwellington.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-track logo-dark">Daniel Wellington</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=loccitane.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-serif logo-gold">L'Occitane</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=virginvoyages.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-script logo-red">Virgin Voyages</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=originalpenguin.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-bold logo-navy">Original Penguin</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=jenis.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-serif logo-dark">Jeni's Ice Creams</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=simon.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-track logo-dark">Simon Malls</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=getaway.house&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-serif logo-green">Getaway</span></li>
+        <li class="logo-tile"><img src="https://www.google.com/s2/favicons?domain=westlakedermatology.com&amp;sz=128" alt="" loading="lazy" onerror="this.remove()" /><span class="logo-word logo-serif logo-teal">Westlake Dermatology</span></li>
       </ul>
       <script async src="https://www.instagram.com/embed.js"></script>
-      <script async src="https://www.tiktok.com/embed.js"></script>
-      <script>
-      window.addEventListener('load', function () {
-        setTimeout(function () {
-          document.querySelectorAll('.tiktok-card .tiktok-embed').forEach(function (bq) {
-            if (!bq.querySelector('iframe')) {
-              var fb = bq.parentElement.querySelector('.tiktok-fallback');
-              if (fb) fb.hidden = false;
-            }
-          });
-        }, 8000);
-      });
-      </script>
     </section>
 
     <section id="kind-words">
