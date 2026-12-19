@@ -10,7 +10,23 @@ const HASH="bd19a6c712cf974d9ab8d14d17e1a56b8a5a06ee0d466a4acc0a80b41265b61c";
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 async function openKit(){
   const r=await fetch('https://raw.githubusercontent.com/themariovilla/themariovilla.github.io/7151e0566a2aa8849ff3ddc31a204c737cf4ba61/media-kit/index.html');
-  const t=await r.text(); document.open(); document.write(t); document.close();
+  const t=await r.text();
+  const doc=new DOMParser().parseFromString(t,'text/html');
+  const drop=['top locations','gender & age','gender and age','audience demographics'];
+  doc.querySelectorAll('h1,h2,h3,h4,h5,h6,p,div,span,section,article,li').forEach(el=>{
+    const txt=(el.textContent||'').trim().toLowerCase().replace(/\s+/g,' ');
+    if(drop.includes(txt)){
+      const box=el.closest('section,article')||el.parentElement||el;
+      // Remove the containing card/section, but never the whole body/main
+      if(box && !['BODY','MAIN','HTML'].includes(box.tagName)) box.remove(); else el.remove();
+    }
+  });
+  // Also drop any remaining blocks mentioning the removed headings or location stats
+  doc.querySelectorAll('section,article,div').forEach(el=>{
+    const txt=(el.textContent||'').toLowerCase();
+    if((txt.includes('top locations')||txt.includes('gender & age')) && txt.length<600) el.remove();
+  });
+  document.open(); document.write('<!DOCTYPE html>'+doc.documentElement.outerHTML); document.close();
 }
 if(sessionStorage.getItem('mk')===HASH) openKit();
 document.getElementById('gate').addEventListener('submit',async e=>{e.preventDefault();
