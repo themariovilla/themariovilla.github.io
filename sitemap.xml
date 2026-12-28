@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://themariovilla.github.io/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -67,21 +68,25 @@
   </url>
   <url>
     <loc>https://themariovilla.github.io/stories/golfland-sunsplash-mesa.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://themariovilla.github.io/stories/san-antonio-marriott-riverwalk.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://themariovilla.github.io/stories/jw-marriott-tucson-starr-pass.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://themariovilla.github.io/stories/home2-suites-el-paso.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
